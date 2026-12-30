@@ -1,1 +1,1 @@
-rootProject.name = "test-annotation"
+rootProject.name = "java-annotation-example"
